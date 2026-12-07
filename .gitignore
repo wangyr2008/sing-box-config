@@ -1,0 +1,11 @@
+# sing-box 运行时产物
+cache.db
+*.db
+*.log
+
+# 本机覆盖配置（含真实节点/密钥，不入库）
+config.local.json
+*.local.json
+
+# macOS
+.DS_Store
