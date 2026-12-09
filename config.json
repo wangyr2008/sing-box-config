@@ -50,7 +50,7 @@
           "geosite-apple@cn",
           "geosite-private"
         ],
-        "server": "ali"
+        "server": "local"
       },
       {
         "rule_set": "fakeipfilter-!cn",
@@ -76,7 +76,7 @@
       {
         "match_response": true,
         "rule_set": "geoip-cn",
-        "server": "ali"
+        "server": "local"
       },
       {
         "query_type": ["A", "AAAA"],
@@ -192,7 +192,7 @@
     {
       "tag": "⚡️ Direct",
       "type": "direct",
-      "domain_resolver": "ali"
+      "domain_resolver": "local"
     }
   ],
   "http_clients": [
