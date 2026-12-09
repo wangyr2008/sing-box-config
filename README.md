@@ -10,7 +10,7 @@
 
 ## 配置要点
 
-- **DNS**：阿里 DoH / 腾讯 DoH 解析国内域名，Google DoH 走代理解析境外域名，FakeIP 段 `198.19.0.0/16`，开启 `optimistic` 与 `reverse_mapping`。
+- **DNS**：国内域名与 `⚡️ Direct` 出站走 `local`（系统解析器，`prefer_go: true`），境外域名走 Google DoH（经代理），FakeIP 段 `198.19.0.0/16`，开启 `optimistic` 与 `reverse_mapping`。`ali` DoH 仍作为 `route.default_domain_resolver` 使用。
 - **分流**：`geosite` / `geoip` 规则集来自 SagerNet 与 MetaCubeX，经 `gh-proxy.com` 加速拉取，按需分派到 `⚡️ Direct`、`🌐 Proxy`、`✨ AIGC`、`🍿 GlobalMedia` 及各地域 `urltest` 出站。
 - **入站**：TUN（`172.19.0.1/30`，`auto_route` + `auto_redirect`）与 mixed 代理（`0.0.0.0:7890`）。
 - **API**：监听 `0.0.0.0:9090`，内置 dashboard。
