@@ -43,7 +43,7 @@
         "action": "reject"
       },
       {
-        "rule_set": ["fakeipfilter-!cn", "fakeipfilter-googlecn"],
+        "rule_set": "fakeipfilter-googlecn",
         "server": "google"
       },
       {
@@ -55,6 +55,10 @@
           "geosite-private"
         ],
         "server": "local"
+      },
+      {
+        "rule_set": "fakeipfilter-!cn",
+        "server": "google"
       },
       {
         "type": "logical",
