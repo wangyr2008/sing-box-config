@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "www.gstatic.com",
+        "ssl.gstatic.com",
+        "fonts.gstatic.com",
+        "fonts.googleapis.com",
+        "g0.gstatic.com",
+        "g1.gstatic.com",
+        "g2.gstatic.com",
+        "g3.gstatic.com",
+        "csi.gstatic.com"
+      ]
+    }
+  ]
+}
