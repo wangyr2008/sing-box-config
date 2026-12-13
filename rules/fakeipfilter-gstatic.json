@@ -7,11 +7,24 @@
         "ssl.gstatic.com",
         "fonts.gstatic.com",
         "fonts.googleapis.com",
+        "fontfiles.googleapis.com",
         "g0.gstatic.com",
         "g1.gstatic.com",
         "g2.gstatic.com",
         "g3.gstatic.com",
-        "csi.gstatic.com"
+        "csi.gstatic.com",
+        "gstaticadssl.l.google.com",
+        "www.recaptcha.net",
+        "recaptcha.net",
+        "www.recaptcha-cn.net",
+        "recaptcha-cn.net",
+        "safebrowsing.googleapis.com",
+        "safebrowsing-cache.google.com",
+        "clientservices.googleapis.com",
+        "googletagmanager.com",
+        "www-googletagmanager.l.google.com",
+        "imasdk.googleapis.com",
+        "cn.widevine.com"
       ]
     }
   ]

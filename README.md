@@ -7,7 +7,7 @@
 | 文件 | 说明 |
 | --- | --- |
 | `config.json` | 主配置，放置于 `/etc/sing-box/config.json` |
-| `rules/fakeipfilter-gstatic.json` | 自定义 fakeipfilter 规则集，排除 gstatic / Google Fonts 走 FakeIP |
+| `rules/fakeipfilter-gstatic.json` | 自定义 fakeipfilter 规则集（22 个域名），排除 gstatic / Google Fonts / reCAPTCHA / SafeBrowsing / GTM / Widevine 走 FakeIP |
 
 ## 配置要点
 
