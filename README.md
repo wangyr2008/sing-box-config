@@ -7,7 +7,7 @@
 | 文件 | 说明 |
 | --- | --- |
 | `config.json` | 主配置，放置于 `/etc/sing-box/config.json` |
-| `rules/fakeipfilter-domestic-cdn.json` | 自定义 fakeipfilter 规则集（22 个域名）：国内有 CDN 节点但连通性不稳的域名，需真实 IP 就近解析，不走 FakeIP |
+| `rules/fakeipfilter-googlecn.json` | 自定义 fakeipfilter 规则集（22 个域名）：Google 系在国内有 CDN 节点但连通性不稳的域名，需真实 IP 就近解析，不走 FakeIP |
 
 ## 配置要点
 
