@@ -53,7 +53,7 @@
         "server": "local"
       },
       {
-        "rule_set": "fakeipfilter-!cn",
+        "rule_set": ["fakeipfilter-!cn", "fakeipfilter-googlecn"],
         "server": "google"
       },
       {
@@ -396,6 +396,12 @@
         "type": "remote",
         "format": "source",
         "url": "https://gh-proxy.com/https://raw.githubusercontent.com/qichiyuhub/rule/refs/heads/main/rules/{tag}.json"
+      },
+      {
+        "tag": "fakeipfilter-googlecn",
+        "type": "remote",
+        "format": "source",
+        "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wangyr2008/sing-box-config/main/rules/{tag}.json"
       },
       {
         "tag": [
