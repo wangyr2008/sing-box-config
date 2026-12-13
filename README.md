@@ -11,7 +11,7 @@
 
 ## 配置要点
 
-- **DNS**：国内域名与 `⚡️ Direct` 出站走 `local`（系统解析器，`prefer_go: true`），境外域名走 Google DoH（经代理），FakeIP 段 `198.19.0.0/16`，开启 `optimistic` 与 `reverse_mapping`。`ali` DoH 仍作为 `route.default_domain_resolver` 使用。自定义的 `fakeipfilter-googlecn` 与 `fakeipfilter-!cn` 一同走 Google DoH 取真实 IP，不进 FakeIP。
+- **DNS**：国内域名与 `⚡️ Direct` 出站走 `local`（系统解析器，`prefer_go: true`），境外域名走 Google DoH（经代理），FakeIP 段 `198.19.0.0/16`，开启 `optimistic` 与 `reverse_mapping`。`ali` DoH 仍作为 `route.default_domain_resolver` 使用。自定义的 `fakeipfilter-googlecn` 前置并强制走 FakeIP，使其绕过 `geosite-cn` 的国内分支、交由 `route` 规则按域名分流；`fakeipfilter-!cn` 走 Google DoH 取真实 IP。
 - **分流**：`geosite` / `geoip` 规则集来自 SagerNet 与 MetaCubeX，经 `gh-proxy.com` 加速拉取，按需分派到 `⚡️ Direct`、`🌐 Proxy`、`✨ AIGC`、`🍿 GlobalMedia` 及各地域 `urltest` 出站。
 - **入站**：TUN（`172.19.0.1/30`，`auto_route` + `auto_redirect`）与 mixed 代理（`0.0.0.0:7890`）。
 - **API**：监听 `0.0.0.0:9090`，内置 dashboard。

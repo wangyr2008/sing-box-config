@@ -44,7 +44,7 @@
       },
       {
         "rule_set": "fakeipfilter-googlecn",
-        "server": "google"
+        "server": "fakeip"
       },
       {
         "rule_set": [
