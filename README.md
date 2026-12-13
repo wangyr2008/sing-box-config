@@ -30,4 +30,4 @@ sing-box run -c /etc/sing-box/config.json
 
 - `✈️ 我的节点`、各 `urltest` 出站的 `outbounds` 均为空，需自行填入真实节点。
 - API `secret` 为默认弱口令，部署到公网前请替换。
-- 本仓库为私有备份，请勿公开分发。
+- 本仓库公开，仅含配置结构，不含任何真实节点凭据。
